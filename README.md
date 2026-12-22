@@ -4,7 +4,7 @@
 
 # Muhammad Saiful Islam
 
-### Web Developer · React & Next.js
+### Software Engineer · React & Next.js
 
 Building modern, responsive, and user-friendly web applications.
 
@@ -16,7 +16,7 @@ Building modern, responsive, and user-friendly web applications.
 
 ## About Me
 
-I'm a Web Developer at **E-Learning & Earning Ltd.**, focused on building practical web applications and business-focused software.
+I'm a Software Engineer at **E-Learning & Earning Ltd.**, focused on building practical web applications and business-focused software.
 
 - Developing modern interfaces with **JavaScript, React, and Next.js**.
 - Creating reusable UI with **Tailwind CSS** and **shadcn/ui**.
@@ -57,13 +57,13 @@ I'm a Web Developer at **E-Learning & Earning Ltd.**, focused on building practi
 - REST API integration and data-driven interfaces
 - Frontend performance and maintainable application architecture
 
-## GitHub Activity
-
-I contribute to projects across my GitHub repositories. For the complete and up-to-date contribution graph, visit my GitHub profile:
+## GitHub Contributions
 
 <div align="center">
 
-[![View GitHub Contributions](https://img.shields.io/badge/View_GitHub_Contribution_Graph-181717?style=for-the-badge&logo=github)](https://github.com/saiful172)
+![GitHub Contributions](https://github.pumbas.net/api/contributions/saiful172)
+
+[View full contribution activity on GitHub](https://github.com/saiful172)
 
 </div>
 
