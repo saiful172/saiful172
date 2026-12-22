@@ -57,15 +57,13 @@ I'm a Web Developer at **E-Learning & Earning Ltd.**, focused on building practi
 - REST API integration and data-driven interfaces
 - Frontend performance and maintainable application architecture
 
-## GitHub Statistics
+## GitHub Activity
+
+I contribute to projects across my GitHub repositories. For the complete and up-to-date contribution graph, visit my GitHub profile:
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=saiful172&show_icons=true&hide_border=true&theme=transparent&rank_icon=github)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=saiful172&layout=compact&hide_border=true&theme=transparent)
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=saiful172&hide_border=true&theme=transparent)](https://github.com/saiful172)
+[![View GitHub Contributions](https://img.shields.io/badge/View_GitHub_Contribution_Graph-181717?style=for-the-badge&logo=github)](https://github.com/saiful172)
 
 </div>
 
